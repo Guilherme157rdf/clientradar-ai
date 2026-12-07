@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="ClientRadar AI: oportunidades reais de negócios com dados públicos e CRM local.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://overpass-api.de https://nominatim.openstreetmap.org; base-uri 'self'; form-action 'self'">
+  <title>ClientRadar AI</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+  <div id="app" class="app">
+    <aside id="sidebar" class="sidebar" aria-label="Navegação">
+      <div class="brand">ClientRadar AI</div>
+      <ul class="nav">
+        <li><a href="#/dashboard">Painel</a></li>
+        <li><a href="#/descoberta">Descoberta</a></li>
+        <li><a href="#/resultados">Resultados</a></li>
+        <li><a href="#/pipeline">Pipeline</a></li>
+        <li><a href="#/leads">Leads</a></li>
+        <li><a href="#/outreach">Abordagem</a></li>
+        <li><a href="#/configuracoes">Configurações</a></li>
+        <li><a href="#/ajuda">Ajuda</a></li>
+      </ul>
+    </aside>
+    <button id="backdrop" class="backdrop" hidden aria-label="Fechar menu" type="button"></button>
+    <section class="workspace">
+      <header class="topbar">
+        <button id="menu" class="menu" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="sidebar">Menu</button>
+      <div class="search" role="search">
+        <label class="visually-hidden" for="global-search">Buscar nos dados locais</label>
+        <input id="global-search" type="search" placeholder="Buscar nos dados locais…" autocomplete="off">
+      </div>
+        <button id="notifications" type="button" aria-label="Central de notificações" aria-haspopup="dialog">Notificações</button>
+      </header>
+      <div id="offline" class="banner offline" hidden role="status">Você está offline. Pesquisas pausam até a conexão voltar.</div>
+      <main id="main" class="main" tabindex="-1"></main>
+    </section>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
